@@ -1,0 +1,9 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.0
+mediapipe==0.10.14
+opencv-python==4.10.0.84
+numpy==1.26.4
+scipy==1.11.4
+pygltflib==1.16.1
+python-multipart==0.0.12
+
